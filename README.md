@@ -17,6 +17,22 @@ Over the next few weeks, I'll be working through the GitBook chapter by chapter,
 2. **Testing & Design Patterns** — Dependency injection, mocking, concurrency, `select`, reflection, `sync`, `context`, property-based tests, and working with files/templates.
 3. **Building an Application** — Putting everything together to build an HTTP server with routing, JSON handling, persistence, command-line apps, and WebSockets.
 
+## Progress
+
+### Go Fundamentals
+- [x] [Hello, World](helloWorld/)
+- [x] [Integers](integers/)
+- [x] [Iteration](iteration/)
+- [x] [Arrays & Slices](arraysAndSlices/)
+- [x] [Structs, Methods & Interfaces](structMethodsInterfaces/)
+- [x] [Pointers & Errors](pointersAndErrors/)
+- [x] [Maps](maps/)
+
+### Testing & Design Patterns
+- [x] [Dependency Injection](dependencyInjection/)
+- [x] [Mocking](mocking/)
+- [x] [Concurrency](concurrency/)
+
 ## Running Tests
 
 To run all tests in the repository:
