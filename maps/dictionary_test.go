@@ -49,7 +49,6 @@ func TestAdd(t *testing.T) {
 }
 
 func TestUpdate(t *testing.T) {
-
 	t.Run("existing word", func(t *testing.T) {
 		word := "test"
 		definition := "this is just a test"

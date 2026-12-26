@@ -6,7 +6,6 @@ import (
 )
 
 func TestWallet(t *testing.T) {
-
 	t.Run("Deposit 10", func(t *testing.T) {
 		wallet := Wallet{}
 		wallet.Deposit(Bitcoin(10))
@@ -35,8 +34,8 @@ func TestWallet(t *testing.T) {
 		fmt.Println(err)
 
 		/*
-		assertError(t, err, ErrInsufficientFunds)
-		assertBalance(t, wallet, Bitcoin(20))
+			assertError(t, err, ErrInsufficientFunds)
+			assertBalance(t, wallet, Bitcoin(20))
 		*/
 	})
 }
@@ -59,7 +58,6 @@ func assertNoError(t testing.TB, got error) {
 
 func assertError(t testing.TB, got, want error) {
 	t.Helper()
-
 	if got == nil {
 		t.Fatal("didn't get an error but wanted one")
 	}

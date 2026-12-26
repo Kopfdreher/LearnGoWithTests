@@ -3,16 +3,16 @@ package main
 import "fmt"
 
 const (
-	spanish = "Spanish"
-	french = "French"
-	german = "German"
+	spanish            = "Spanish"
+	french             = "French"
+	german             = "German"
 	englishHelloPrefix = "Hello, "
 	spanishHelloPrefix = "Hola, "
-	frenchHelloPrefix = "Bonjour, "
-	germanHelloPrefix = "Hallo, "
+	frenchHelloPrefix  = "Bonjour, "
+	germanHelloPrefix  = "Hallo, "
 )
 
-func Hello(name string, language string) string {
+func Hello(name, language string) string {
 	if name == "" {
 		name = "World"
 	}

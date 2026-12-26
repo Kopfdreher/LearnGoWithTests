@@ -6,7 +6,6 @@ import (
 )
 
 func TestSum(t *testing.T) {
-
 	t.Run("collection of any size", func(t *testing.T) {
 		numbers := []int{1, 2, 3}
 
@@ -24,12 +23,11 @@ func TestSumAll(t *testing.T) {
 	want := []int{3, 9}
 
 	if !slices.Equal(got, want) {
-		t.Errorf("got %d want %d", got, want)
+		t.Errorf("got %v want %v", got, want)
 	}
 }
 
 func TestSumAllTails(t *testing.T) {
-
 	checkSums := func(t *testing.T, got, want []int) {
 		t.Helper()
 		if !slices.Equal(got, want) {

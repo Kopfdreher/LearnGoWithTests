@@ -86,5 +86,7 @@ func (s *SpyCountdownOperations) Write(p []byte) (n int, err error) {
 	return
 }
 
-const write = "write"
-const sleep = "sleep"
+const (
+	write = "write"
+	sleep = "sleep"
+)
