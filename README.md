@@ -32,6 +32,7 @@ Over the next few weeks, I'll be working through the GitBook chapter by chapter,
 - [x] [Dependency Injection](dependencyInjection/)
 - [x] [Mocking](mocking/)
 - [x] [Concurrency](concurrency/)
+- [ ] [Select](select/)
 
 ## Running Tests
 
