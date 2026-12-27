@@ -6,22 +6,20 @@ import (
 )
 
 func Racer(a, b string) (winner string) {
-	startA := time.Now()
-	resp, err := http.Get(a)
-	if err == nil {
-		resp.Body.Close()
-	}
-	aDuration := time.Since(startA)
-
-	startB := time.Now()
-	resp, err = http.Get(b)
-	if err == nil {
-		resp.Body.Close()
-	}
-	bDuration := time.Since(startB)
+	aDuration := measureReponseTime(a)
+	bDuration := measureReponseTime(b)
 
 	if aDuration < bDuration {
 		return a
 	}
 	return b
+}
+
+func measureReponseTime(url string) time.Duration {
+	start := time.Now()
+	resp, err := http.Get(url)
+	if err == nil {
+		resp.Body.Close()
+	}
+	return time.Since(start)
 }
